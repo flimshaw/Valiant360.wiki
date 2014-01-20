@@ -8,4 +8,5 @@ There's a few different ways to expose the video player functions to the library
 **JQuery**
 
 ```$("#videoPlayer").Valiant(); // instantiates player on video element, fills specified size with standard controls and mouse tracking
+
 $("#videoPlayer").Valiant().pause(); // pauses video etc etc```
