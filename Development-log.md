@@ -1,6 +1,8 @@
 #### 1.19.14
 Picked the project back up tonight and began officially licensing it with the standard MIT license.  There've been a few new cool 360 degree video projects coming out, so seems like people might actually be interested in this code I've had hacked together for a while.  I'll try to get my server-side stitching code together as well.
 
+Today I began rearranging files to be less specific to my road trip footage, and planned out the beginnings of a roadmap for the project.  It seems like it would be useful to more people now that 360 degree videos are becoming common.
+
 #### 12.25.13
 Got git push->deploy working (git push live master), and synced files up to the server.  Then did research on different camera modules once I started noticing artifacts in the video.  Looked into various modules that might someday build an error-free 360 degree rig with real frame syncing and everything.  Realized how much work hardware is and put it on the back burner, trying to nip avenues of thought like that in the bud before I end up doing them and blowing a year of my life.
 
