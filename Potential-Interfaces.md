@@ -1,5 +1,3 @@
-### Potential Interfaces
-
 There's a few different ways to expose the video player functions to the library's users.  I'm not sure which is really best, and I guess ideally it would be nice to avoid requiring JQuery, but it does make it pretty darn easy for most people to use to create new things.
 
 **Generic**
