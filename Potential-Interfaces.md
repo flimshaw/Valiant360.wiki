@@ -3,9 +3,7 @@ There's a few different ways to expose the video player functions to the library
 **Generic**
 
 ```var v = new Valiant360("videos/filename.mp4"); // instantiate object
-
 v.play();
-
 v.pause();```
 
 
