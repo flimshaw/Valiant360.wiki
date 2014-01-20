@@ -1,3 +1,6 @@
+#### 1.20.14
+Began migrating to a standard jQuery plugin, probably another 4 hours or so before I have something basic working with a more standardized interface.
+
 #### 1.19.14
 Picked the project back up tonight and began officially licensing it with the standard MIT license.  There've been a few new cool 360 degree video projects coming out, so seems like people might actually be interested in this code I've had hacked together for a while.  I'll try to get my server-side stitching code together as well.
 
