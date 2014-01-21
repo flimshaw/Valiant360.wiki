@@ -1,4 +1,7 @@
-#### 1.20.14
+#### 1.20.14 - PM
+Finished a basic jQuery plugin implementation, cleaned up the demo files so they didn't have Valiant-specific references (though the video file still isn't in the repo).  I have to export a really short high res clip to show, probably the thumbs up or reno clip.  Gotta clean up the documentation next, and update build scripts to export a ready-to-use minified version that includes jQuery and ThreeJS.  Also I need to wire up the play, pause and maybe seek functions.
+
+#### 1.20.14 - AM
 Began migrating to a standard jQuery plugin, probably another 4 hours or so before I have something basic working with a more standardized interface.
 
 #### 1.19.14
