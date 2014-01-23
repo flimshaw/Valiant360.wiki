@@ -1,3 +1,8 @@
+#### 1.22.14
+Did a whole bunch of research on canvas fallbacks and mobile rendering.  Long story short: WebGL on mobile isn't up to this particular task yet.  Given what I know, it wouldn't be hard to write an app that would do it, but getting people to install an app is another story.
+
+If I could get the video texture to work, we'd at least have a good chance of support on all new Android phones going forward out of the box, but it's hard to say if that'll work easily.  Going to post a bug report in mrdoob's repo and see what they say.
+
 #### 1.20.14 - PM
 Finished a basic jQuery plugin implementation, cleaned up the demo files so they didn't have Valiant-specific references (though the video file still isn't in the repo).  I have to export a really short high res clip to show, probably the thumbs up or reno clip.  Gotta clean up the documentation next, and update build scripts to export a ready-to-use minified version that includes jQuery and ThreeJS.  Also I need to wire up the play, pause and maybe seek functions.
 
