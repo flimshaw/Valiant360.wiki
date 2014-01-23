@@ -1,3 +1,6 @@
+#### 1.23.14
+Updated readme with more detailed explanations.  Added scripts to grunt for copying demo files to the github demo hosting repo.  Deployed an actual demo of the code there and provided links.  Implemented play and pause functions, and added lon/lat settings as passable options.
+
 #### 1.22.14
 Did a whole bunch of research on canvas fallbacks and mobile rendering.  Long story short: WebGL on mobile isn't up to this particular task yet.  Given what I know, it wouldn't be hard to write an app that would do it, but getting people to install an app is another story.
 
