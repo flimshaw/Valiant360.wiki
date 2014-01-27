@@ -2,4 +2,5 @@
 
 Here be the wiki of the Valiant360 project.
 
-* (Development Log)[https://github.com/flimshaw/Valiant360/wiki/Development-log]
+* [Development Log](https://github.com/flimshaw/Valiant360/wiki/Development-log)
+* 
