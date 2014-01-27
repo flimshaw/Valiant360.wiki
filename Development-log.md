@@ -1,3 +1,8 @@
+#### 1.27.14
+Many updates over the weekend. Cleaned up the repository and grunt tasks for deployment and build, created a new website to host code and examples, added onscreen controls for fullscreen play and mute with font awesome icons, api calls for updating the video file. Have to cleanup the zip file download to include a working demo and see if I can make it work with images as well.
+
+Having the ability to split a very large image texture into pieces to put it all on the gpu would let this be a fairly good panorama image viewer as well.
+
 #### 1.23.14
 Updated readme with more detailed explanations.  Added scripts to grunt for copying demo files to the github demo hosting repo.  Deployed an actual demo of the code there and provided links.  Implemented play and pause functions, and added lon/lat settings as passable options.
 
