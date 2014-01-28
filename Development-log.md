@@ -1,3 +1,7 @@
+#### 1.27.14 pm
+
+Created a Todo list in the wiki of features I'd like to implement at some point, in no particular order, but mostly with the easy ones at the top.  Listened to this old Alan Parsons Project record I have and hung out on the couch writing on my ipad. Programming has certainly become a cozier endeavor in my lifetime.
+
 #### 1.27.14
 Many updates over the weekend. Cleaned up the repository and grunt tasks for deployment and build, created a new website to host code and examples, added onscreen controls for fullscreen play and mute with font awesome icons, api calls for updating the video file. Have to cleanup the zip file download to include a working demo and see if I can make it work with images as well.
 
