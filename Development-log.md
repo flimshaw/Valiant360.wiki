@@ -1,3 +1,6 @@
+#### 2.2.14
+Added a few more functions for displaying photos, options for hiding the controls and using a click-and-drag motion instead of the standard mouse following motion.  Bumped version up to 0.2.0, felt good.
+
 #### 1.27.14 pm
 
 Created a Todo list in the wiki of features I'd like to implement at some point, in no particular order, but mostly with the easy ones at the top.  Listened to this old Alan Parsons Project record I have and hung out on the couch writing on my ipad. Programming has certainly become a cozier endeavor in my lifetime.
