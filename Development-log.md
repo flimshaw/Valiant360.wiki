@@ -1,3 +1,6 @@
+#### 8.26.16
+Welp, haven't updated this in a while!  Checked in a pull request this morning and made a few tweaks to the styling, deployed version 0.4.2.
+
 #### 2.2.14
 Added a few more functions for displaying photos, options for hiding the controls and using a click-and-drag motion instead of the standard mouse following motion.  Bumped version up to 0.2.0, felt good.
 
